@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Leave Management</title>
+</head>
+
+<body>
+    <form id="leaveForm">
+        <select name="leave_type" required>
+            <option value="1">Vacation</option>
+            <option value="2">Sick</option>
+        </select>
+        <input type="date" name="start_date" required />
+        <input type="date" name="end_date" required />
+        <textarea name="reason" required></textarea>
+        <button type="submit">Apply Leave</button>
+    </form>
+</body>
+
+</html>
